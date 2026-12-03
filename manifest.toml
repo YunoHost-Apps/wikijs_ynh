@@ -7,7 +7,7 @@ name = "Wiki.js"
 description.en = "Powerful and extensible Wiki"
 description.fr = "Wiki puissant et extensible"
 
-version = "2.5.315~ynh2"
+version = "2.5.317~ynh1"
 
 maintainers = ["yalh76"]
 
@@ -16,7 +16,7 @@ license = "AGPL-3.0-or-later"
 website = "https://wiki.js.org/"
 demo = "https://docs-beta.requarks.io/"
 userdoc = "https://docs-beta.requarks.io/"
-code = "https://github.com/Requarks/wiki"
+code = "https://github.com/requarks/wiki-v2"
 
 [integration]
 yunohost = ">= 12.1.39"
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 [resources]
     [resources.sources.main]
     in_subdir = false
-    url = "https://github.com/requarks/wiki/releases/download/v2.5.315/wiki-js.tar.gz"
-    sha256 = "34cb53223ff2b00be3cc98cc8190535322b4fcc0a7af1d114c1225143e63f5e4"
+    url = "https://github.com/requarks/wiki-v2/releases/download/v2.5.317/wiki-js.tar.gz"
+    sha256 = "cf619faf8181bbfed155b71baf744690811e21c5e53ae1ceca98509e75b6dd9b"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "wiki-js.tar.gz"
