@@ -19,7 +19,7 @@ userdoc = "https://docs-beta.requarks.io/"
 code = "https://github.com/requarks/wiki-v2"
 
 [integration]
-yunohost = ">= 12.1.39"
+yunohost = ">= 12.1.43"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
