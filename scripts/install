@@ -31,6 +31,16 @@ ynh_script_progression "Setting up source files..."
 # Download, check integrity, uncompress and patch the source from manifest.toml
 ynh_setup_source --dest_dir="$install_dir"
 
+
+#=================================================
+# BUILD DEPENDENCIES
+#=================================================
+ynh_script_progression "Building dependencies..."
+
+pushd "$install_dir/backend"
+ynh_hide_warnings ynh_exec_as_app npm install --omit=dev
+popd
+
 #=================================================
 # APP INITIAL CONFIGURATION
 #=================================================

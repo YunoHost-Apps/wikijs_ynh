@@ -7,7 +7,7 @@ name = "Wiki.js"
 description.en = "Powerful and extensible Wiki"
 description.fr = "Wiki puissant et extensible"
 
-version = "2.5.315~ynh2"
+version = "3.10.2~ynh1"
 
 maintainers = ["yalh76"]
 
@@ -19,7 +19,7 @@ userdoc = "https://docs-beta.requarks.io/"
 code = "https://github.com/Requarks/wiki"
 
 [integration]
-yunohost = ">= 12.1.39"
+yunohost = ">= 13.0.0"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 [resources]
     [resources.sources.main]
     in_subdir = false
-    url = "https://github.com/requarks/wiki/releases/download/v2.5.315/wiki-js.tar.gz"
-    sha256 = "34cb53223ff2b00be3cc98cc8190535322b4fcc0a7af1d114c1225143e63f5e4"
+    url = "https://github.com/requarks/wiki/releases/download/3.10.2/wiki-js.tar.gz"
+    sha256 = "62439b870e86da35d4f6c15b208d1b81c495ad282577b3289685b01d660243d5"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "wiki-js.tar.gz"
@@ -65,4 +65,4 @@ ram.runtime = "50M"
     type = "postgresql"
 
     [resources.nodejs]
-    version = "24"
+    version = "26"
