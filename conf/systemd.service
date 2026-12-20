@@ -9,7 +9,7 @@ Group=__APP__
 Environment=PATH=__PATH_WITH_NODEJS__
 Environment=NODE_ENV=production
 WorkingDirectory=__INSTALL_DIR__
-ExecStart=__NODEJS_DIR__/node __INSTALL_DIR__/backend
+ExecStart=__NODEJS_DIR__/node --no-experimental-webstorage __INSTALL_DIR__/backend
 Restart=always
 
 # Sandboxing options to harden security
