@@ -1,5 +1,13 @@
 Wiki.js was successfully installed :)
 
+A **default admin user** has been created with the following credentials:  
+- email : `admin@example.com`
+- password: `12345678`
+  
+:warning: **you must change that.**
+
+--- 
+
 Please open https://__DOMAIN____PATH__ and follow the steps to setup LDAP for Wiki.js
 
 After following the setup steps, login, create an home page, click on the upper right wheel.
