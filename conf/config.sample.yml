@@ -21,7 +21,7 @@ db:
   user: __DB_USER__
   pass: __DB_PWD__
   db: __DB_NAME__
-  schema: wiki
+  schema: public
   ssl: false
 
   # Optional
