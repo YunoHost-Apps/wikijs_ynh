@@ -43,7 +43,7 @@ ram.runtime = "50M"
     [resources.sources.main]
     in_subdir = false
     url = "https://github.com/requarks/wiki-v2/releases/download/v2.5.317/wiki-js.tar.gz"
-    sha256 = "sha256:cf619faf8181bbfed155b71baf744690811e21c5e53ae1ceca98509e75b6dd9b"
+    sha256 = "cf619faf8181bbfed155b71baf744690811e21c5e53ae1ceca98509e75b6dd9b"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "wiki-js.tar.gz"
