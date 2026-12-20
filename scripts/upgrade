@@ -18,6 +18,10 @@ ynh_systemctl --service="$app" --action="stop" --log_path=systemd
 #=================================================
 ynh_script_progression "Ensuring downward compatibility..."
 
+if ynh_app_upgrading_from_version_before 2.5.317~ynh1; then
+ynh_die "Because of the major differences between 2.x and 3.x, an in-place upgrade is NOT possible. Instead, a migration process is provided to easily transfer all data between your old 2.x installation and a new 3.x installation."
+fi
+
 # If ldap_user doesn't exist, retrieve it or create it
 if [[ -z "${ldap_user:-}" ]]; then
     ldap_user="svc_${app}_ldap"
