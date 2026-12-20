@@ -144,4 +144,4 @@ dataPath: ./data
 # Maximum size of API requests body that can be parsed. Does not affect
 # file uploads.
 
-bodyParserLimit: 5mb
+bodyParserLimit: 5242880
