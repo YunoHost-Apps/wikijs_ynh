@@ -7,7 +7,7 @@ name = "Wiki.js"
 description.en = "Powerful and extensible Wiki"
 description.fr = "Wiki puissant et extensible"
 
-version = "2.5.317~ynh2"
+version = "2.5.317~ynh1"
 
 maintainers = ["yalh76"]
 
