@@ -7,7 +7,7 @@ name = "Wiki.js"
 description.en = "Powerful and extensible Wiki"
 description.fr = "Wiki puissant et extensible"
 
-version = "3.11.0~ynh1"
+version = "3.12.0~ynh1"
 
 maintainers = ["yalh76"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 [resources]
     [resources.sources.main]
     in_subdir = false
-    url = "https://github.com/requarks/wiki/releases/download/3.11.0/wiki-js.tar.gz"
-    sha256 = "ac7ff356761ff3d4fa0e09316c32231012303203a01fc4840a02ce79b6434824"
+    url = "https://github.com/requarks/wiki/releases/download/3.12.0/wiki-js.tar.gz"
+    sha256 = "2d6e191e4bb038b0fff18b4a78551f35665f14e0a1a0ef55d40b1541345b9c06"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "wiki-js.tar.gz"
